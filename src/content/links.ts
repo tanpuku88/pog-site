@@ -21,6 +21,30 @@ export const RECOMMENDED_SITES: RecommendedSite[] = [
     desc: "競馬専門紙の元美浦トラックマン・高田湊都さんのブログ。血統・配合論を中心に読み解き、クラブ馬POGの主催もしています。血統から指名馬を探したいときに。",
   },
   {
+    name: "血統競馬.com（火下遊）",
+    url: "https://xn--zuzt4cf1p1qr.com/",
+    label: "血統・予想",
+    desc: "血統とデータ分析で中央・地方の重賞を読み解く、火下遊さんの競馬予想ブログ。noteの記事は当サイトのトップページにも掲載中。POGの血統視点の参考にどうぞ。",
+  },
+  {
+    name: "POG一口馬主情報局",
+    url: "https://pog-info.com/",
+    label: "POG情報",
+    desc: "POG・一口馬主専門の情報サイト。2歳馬の次走報や新馬戦の予定、各クラブの募集馬情報がまとまっていて、ご自身でもPOG企画を主催。ドラフト前の情報収集に。",
+  },
+  {
+    name: "血統で楽しむ競馬",
+    url: "https://keiba-bloodline.com/",
+    label: "血統",
+    desc: "血統分析ブログ。「週間デビューWatch」で新馬戦の注目馬を血統から読み解きます。POG向けの2歳馬カテゴリや、種牡馬・種付料の情報も充実。",
+  },
+  {
+    name: "この馬を狙え！",
+    url: "https://konoumawonerae.blog.jp/",
+    label: "新馬戦",
+    desc: "新馬戦（メイクデビュー）専門のブログ。開催日ごとにコンピ指数から狙い馬を提示し、結果まで記録しています。当サイトの新馬戦ページとあわせてどうぞ。",
+  },
+  {
     name: "まとまり系競馬サロン Mラジ",
     url: "https://keiba-mradio.com/",
     label: "ラジオ",
