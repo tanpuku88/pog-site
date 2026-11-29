@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T02:48:59.888Z",
+ "generated_at": "2026-11-29T01:15:24.391Z",
  "season_crop": 2024,
  "jockeys": {
   "松山弘平": {
@@ -602,6 +602,11 @@
    "debutWins": 1,
    "debutPlaces": 4
   },
+  "石川慎将": {
+   "debutRides": 11,
+   "debutWins": 3,
+   "debutPlaces": 6
+  },
   "下原理": {
    "debutRides": 11,
    "debutWins": 0,
@@ -661,11 +666,6 @@
    "debutRides": 10,
    "debutWins": 3,
    "debutPlaces": 8
-  },
-  "石川慎将": {
-   "debutRides": 10,
-   "debutWins": 2,
-   "debutPlaces": 5
   },
   "鷹見陸": {
    "debutRides": 10,
