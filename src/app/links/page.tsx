@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { RECOMMENDED_SITES } from "@/content/links";
+import { RECOMMENDED_SITES, RELATED_SITES } from "@/content/links";
 
 export const metadata: Metadata = {
   title: "おすすめサイト",
@@ -17,6 +17,20 @@ export default function Links() {
         POGの指名馬選びや週末の競馬がもっと楽しくなる、監修者おすすめのサイトです。
       </p>
 
+      <div className="sec-title"><h2>たんぷく88の関連サイト</h2></div>
+      <div className="sv-policy">
+        {RELATED_SITES.map((s) => (
+          <div className="card" key={s.url}>
+            <span className="kj-badge nar">{s.label}</span>
+            <strong style={{ display: "block", margin: "6px 0 4px" }}>
+              <a href={s.url} target="_blank" rel="noreferrer">{s.name} ↗</a>
+            </strong>
+            <span className="muted">{s.desc}</span>
+          </div>
+        ))}
+      </div>
+
+      <div className="sec-title"><h2>おすすめサイト（相互リンク）</h2></div>
       <div className="sv-policy">
         {RECOMMENDED_SITES.map((s) => (
           <div className="card" key={s.url}>
