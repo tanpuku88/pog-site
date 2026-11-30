@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:15:24.391Z",
+ "generated_at": "2026-11-30T01:19:57.119Z",
  "season_crop": 2024,
  "jockeys": {
   "松山弘平": {
@@ -887,6 +887,16 @@
    "debutWins": 1,
    "debutPlaces": 5
   },
+  "永森大智": {
+   "debutRides": 7,
+   "debutWins": 3,
+   "debutPlaces": 4
+  },
+  "多田羅誠": {
+   "debutRides": 7,
+   "debutWins": 2,
+   "debutPlaces": 3
+  },
   "亀田温心": {
    "debutRides": 7,
    "debutWins": 0,
@@ -957,6 +967,11 @@
    "debutWins": 1,
    "debutPlaces": 3
   },
+  "宮川実": {
+   "debutRides": 6,
+   "debutWins": 1,
+   "debutPlaces": 2
+  },
   "中井裕二": {
    "debutRides": 6,
    "debutWins": 0,
@@ -965,11 +980,6 @@
   "澤田龍哉": {
    "debutRides": 6,
    "debutWins": 0,
-   "debutPlaces": 2
-  },
-  "多田羅誠": {
-   "debutRides": 6,
-   "debutWins": 2,
    "debutPlaces": 2
   },
   "仲野光馬": {
@@ -992,11 +1002,6 @@
    "debutWins": 0,
    "debutPlaces": 1
   },
-  "永森大智": {
-   "debutRides": 6,
-   "debutWins": 2,
-   "debutPlaces": 3
-  },
   "中越琉世": {
    "debutRides": 6,
    "debutWins": 0,
@@ -1006,6 +1011,11 @@
    "debutRides": 6,
    "debutWins": 0,
    "debutPlaces": 2
+  },
+  "加藤翔馬": {
+   "debutRides": 6,
+   "debutWins": 1,
+   "debutPlaces": 4
   },
   "笠野雄大": {
    "debutRides": 6,
@@ -1052,6 +1062,11 @@
    "debutWins": 2,
    "debutPlaces": 3
   },
+  "城野慈尚": {
+   "debutRides": 5,
+   "debutWins": 0,
+   "debutPlaces": 0
+  },
   "松木大地": {
    "debutRides": 5,
    "debutWins": 1,
@@ -1060,11 +1075,6 @@
   "野澤憲彦": {
    "debutRides": 5,
    "debutWins": 0,
-   "debutPlaces": 2
-  },
-  "宮川実": {
-   "debutRides": 5,
-   "debutWins": 1,
    "debutPlaces": 2
   },
   "中山蓮王": {
@@ -1127,11 +1137,6 @@
    "debutWins": 0,
    "debutPlaces": 1
   },
-  "加藤翔馬": {
-   "debutRides": 5,
-   "debutWins": 1,
-   "debutPlaces": 3
-  },
   "魚住謙心": {
    "debutRides": 5,
    "debutWins": 0,
@@ -1141,11 +1146,6 @@
    "debutRides": 4,
    "debutWins": 0,
    "debutPlaces": 3
-  },
-  "城野慈尚": {
-   "debutRides": 4,
-   "debutWins": 0,
-   "debutPlaces": 0
   },
   "明星晴大": {
    "debutRides": 4,
@@ -1228,6 +1228,11 @@
    "debutPlaces": 0
   },
   "南郷家全": {
+   "debutRides": 3,
+   "debutWins": 0,
+   "debutPlaces": 1
+  },
+  "岡遼太郎": {
    "debutRides": 3,
    "debutWins": 0,
    "debutPlaces": 1
@@ -1326,11 +1331,6 @@
    "debutRides": 2,
    "debutWins": 0,
    "debutPlaces": 0
-  },
-  "岡遼太郎": {
-   "debutRides": 2,
-   "debutWins": 0,
-   "debutPlaces": 1
   },
   "山崎雅由": {
    "debutRides": 2,
