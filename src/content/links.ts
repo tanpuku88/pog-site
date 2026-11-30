@@ -1,6 +1,52 @@
 /** おすすめサイト（相互リンク先）。フッターにも一部を掲載する */
 export type RecommendedSite = { name: string; url: string; label: string; desc: string };
 
+/** たんぷく88の関連サイト（自前メディア・公式アカウント） */
+export const RELATED_SITES: RecommendedSite[] = [
+  {
+    name: "たんぷく88公式ハブ",
+    url: "https://tanpuku88-hub.web.app/",
+    label: "公式ハブ",
+    desc: "たんぷく88の各サイト・SNSへの入口をまとめた公式ハブ。予想ブログ、データサイト、グッズやSNSまで、ここからたどれます。",
+  },
+  {
+    name: "たんぷくの当たる無料競馬予想",
+    url: "https://xn--n8j053hxwe15nbnjri1cm7s.com/",
+    label: "予想ブログ",
+    desc: "南関競馬を中心に、無料予想とデータ分析を更新するブログ。重賞の展望・回顧や、馬場・枠・脚質の傾向データの固定ページも充実。",
+  },
+  {
+    name: "南関競馬データ攻略",
+    url: "https://nankan-course-9899.web.app",
+    label: "データ",
+    desc: "南関4場（大井・川崎・船橋・浦和）の出走データを集計したデータサイト。枠・脚質・人気の傾向、馬場・クラス別の勝ち時計、騎手・調教師データまで。",
+  },
+  {
+    name: "フランケルJr.の競馬予想",
+    url: "https://frankelkeiba.com/",
+    label: "穴予想",
+    desc: "たんぷく88の永遠のライバル（という設定）の穴狙い専門サイト。南関全レースの穴予想を毎日更新。人気馬を疑う視点がPOGの穴馬探しにも。",
+  },
+  {
+    name: "サードステージ88（ウイニングポスト攻略）",
+    url: "https://winningpost8.net/",
+    label: "ゲーム攻略",
+    desc: "ウイニングポスト全作品と競馬ゲームの攻略サイト。史実馬データや繁殖・育成のガイドが充実していて、ゲーム内POGの参考にもなります。",
+  },
+  {
+    name: "note（たんぷく88）",
+    url: "https://note.com/kikumaamune",
+    label: "note",
+    desc: "予想パックやコラムを販売するnote。南関の全レースパックやセレクト5など、当サイトとはまた違う形で予想を届けています。",
+  },
+  {
+    name: "YouTube（トリプル馬単伝道師 たんぷく88）",
+    url: "https://www.youtube.com/@kikumasamune88",
+    label: "YouTube",
+    desc: "メインチャンネル。重賞の展望やトリプル馬単の解説、ライブ配信など、動画で競馬を楽しみたいときに。",
+  },
+];
+
 export const RECOMMENDED_SITES: RecommendedSite[] = [
   {
     name: "競馬の魅力",
