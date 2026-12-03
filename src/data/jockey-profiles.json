@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:16:09.228Z",
+ "generated_at": "2026-12-03T20:32:20.096Z",
  "season_crop": 2024,
  "jockeys": {
   "松山弘平": {
@@ -73,9 +73,9 @@
    "debutPlaces": 15
   },
   "笹川翼": {
-   "debutRides": 52,
+   "debutRides": 53,
    "debutWins": 14,
-   "debutPlaces": 35
+   "debutPlaces": 36
   },
   "岩橋勇二": {
    "debutRides": 51,
@@ -117,20 +117,25 @@
    "debutWins": 0,
    "debutPlaces": 5
   },
+  "石川倭": {
+   "debutRides": 47,
+   "debutWins": 6,
+   "debutPlaces": 17
+  },
   "佐々木大": {
    "debutRides": 46,
    "debutWins": 4,
    "debutPlaces": 14
   },
-  "石川倭": {
-   "debutRides": 46,
-   "debutWins": 6,
-   "debutPlaces": 17
-  },
   "武豊": {
    "debutRides": 45,
    "debutWins": 5,
    "debutPlaces": 17
+  },
+  "野畑凌": {
+   "debutRides": 44,
+   "debutWins": 11,
+   "debutPlaces": 24
   },
   "落合玄太": {
    "debutRides": 44,
@@ -141,11 +146,6 @@
    "debutRides": 44,
    "debutWins": 7,
    "debutPlaces": 22
-  },
-  "野畑凌": {
-   "debutRides": 43,
-   "debutWins": 11,
-   "debutPlaces": 24
   },
   "桑村真明": {
    "debutRides": 43,
@@ -158,9 +158,9 @@
    "debutPlaces": 15
   },
   "矢野貴之": {
-   "debutRides": 42,
-   "debutWins": 15,
-   "debutPlaces": 28
+   "debutRides": 43,
+   "debutWins": 16,
+   "debutPlaces": 29
   },
   "斎藤新": {
    "debutRides": 41,
@@ -297,6 +297,11 @@
    "debutWins": 2,
    "debutPlaces": 7
   },
+  "本田正重": {
+   "debutRides": 25,
+   "debutWins": 8,
+   "debutPlaces": 17
+  },
   "杉原誠人": {
    "debutRides": 24,
    "debutWins": 1,
@@ -311,11 +316,6 @@
    "debutRides": 24,
    "debutWins": 1,
    "debutPlaces": 2
-  },
-  "本田正重": {
-   "debutRides": 24,
-   "debutWins": 8,
-   "debutPlaces": 16
   },
   "嶋田純次": {
    "debutRides": 24,
@@ -492,6 +492,16 @@
    "debutWins": 1,
    "debutPlaces": 5
   },
+  "達城龍次": {
+   "debutRides": 15,
+   "debutWins": 2,
+   "debutPlaces": 7
+  },
+  "吉井章": {
+   "debutRides": 15,
+   "debutWins": 1,
+   "debutPlaces": 4
+  },
   "吉村智洋": {
    "debutRides": 15,
    "debutWins": 5,
@@ -502,20 +512,15 @@
    "debutWins": 4,
    "debutPlaces": 7
   },
-  "新原周馬": {
-   "debutRides": 14,
-   "debutWins": 2,
-   "debutPlaces": 5
-  },
-  "達城龍次": {
+  "渡辺竜也": {
    "debutRides": 14,
    "debutWins": 2,
    "debutPlaces": 7
   },
-  "吉井章": {
+  "新原周馬": {
    "debutRides": 14,
-   "debutWins": 1,
-   "debutPlaces": 4
+   "debutWins": 2,
+   "debutPlaces": 5
   },
   "コレット": {
    "debutRides": 14,
@@ -526,11 +531,6 @@
    "debutRides": 14,
    "debutWins": 0,
    "debutPlaces": 4
-  },
-  "渡辺竜也": {
-   "debutRides": 13,
-   "debutWins": 2,
-   "debutPlaces": 7
   },
   "上里直汰": {
    "debutRides": 13,
@@ -777,6 +777,16 @@
    "debutWins": 0,
    "debutPlaces": 0
   },
+  "杉山海波": {
+   "debutRides": 8,
+   "debutWins": 0,
+   "debutPlaces": 1
+  },
+  "御神本訓": {
+   "debutRides": 8,
+   "debutWins": 1,
+   "debutPlaces": 4
+  },
   "菅原辰徳": {
    "debutRides": 8,
    "debutWins": 1,
@@ -840,16 +850,6 @@
   "山本咲希": {
    "debutRides": 7,
    "debutWins": 3,
-   "debutPlaces": 4
-  },
-  "杉山海波": {
-   "debutRides": 7,
-   "debutWins": 0,
-   "debutPlaces": 1
-  },
-  "御神本訓": {
-   "debutRides": 7,
-   "debutWins": 1,
    "debutPlaces": 4
   },
   "鈴木祐": {
@@ -1087,6 +1087,11 @@
    "debutWins": 0,
    "debutPlaces": 1
   },
+  "谷内貫太": {
+   "debutRides": 5,
+   "debutWins": 0,
+   "debutPlaces": 2
+  },
   "田知弘久": {
    "debutRides": 5,
    "debutWins": 0,
@@ -1111,6 +1116,11 @@
    "debutRides": 5,
    "debutWins": 2,
    "debutPlaces": 3
+  },
+  "高橋優": {
+   "debutRides": 5,
+   "debutWins": 0,
+   "debutPlaces": 1
   },
   "柴田勇真": {
    "debutRides": 5,
@@ -1152,11 +1162,6 @@
    "debutWins": 1,
    "debutPlaces": 2
   },
-  "谷内貫太": {
-   "debutRides": 4,
-   "debutWins": 0,
-   "debutPlaces": 1
-  },
   "竹吉徹": {
    "debutRides": 4,
    "debutWins": 0,
@@ -1177,15 +1182,15 @@
    "debutWins": 0,
    "debutPlaces": 0
   },
-  "今井貴大": {
+  "西優哉": {
    "debutRides": 4,
    "debutWins": 1,
    "debutPlaces": 2
   },
-  "高橋優": {
+  "今井貴大": {
    "debutRides": 4,
-   "debutWins": 0,
-   "debutPlaces": 0
+   "debutWins": 1,
+   "debutPlaces": 2
   },
   "バルザロ": {
    "debutRides": 4,
@@ -1257,11 +1262,6 @@
    "debutWins": 2,
    "debutPlaces": 3
   },
-  "西優哉": {
-   "debutRides": 3,
-   "debutWins": 0,
-   "debutPlaces": 1
-  },
   "中村尚平": {
    "debutRides": 3,
    "debutWins": 0,
@@ -1271,6 +1271,11 @@
    "debutRides": 3,
    "debutWins": 0,
    "debutPlaces": 0
+  },
+  "東川慎": {
+   "debutRides": 3,
+   "debutWins": 0,
+   "debutPlaces": 1
   },
   "所蛍": {
    "debutRides": 3,
@@ -1315,6 +1320,11 @@
   "大坪慎": {
    "debutRides": 2,
    "debutWins": 0,
+   "debutPlaces": 1
+  },
+  "横川怜央": {
+   "debutRides": 2,
+   "debutWins": 1,
    "debutPlaces": 1
   },
   "友森翔太": {
@@ -1393,11 +1403,6 @@
    "debutPlaces": 2
   },
   "濱田達也": {
-   "debutRides": 2,
-   "debutWins": 0,
-   "debutPlaces": 1
-  },
-  "東川慎": {
    "debutRides": 2,
    "debutWins": 0,
    "debutPlaces": 1
@@ -1488,11 +1493,6 @@
    "debutPlaces": 0
   },
   "鮫島良太": {
-   "debutRides": 1,
-   "debutWins": 0,
-   "debutPlaces": 0
-  },
-  "横川怜央": {
    "debutRides": 1,
    "debutWins": 0,
    "debutPlaces": 0
@@ -1611,6 +1611,11 @@
    "debutRides": 1,
    "debutWins": 0,
    "debutPlaces": 1
+  },
+  "遠藤健太": {
+   "debutRides": 1,
+   "debutWins": 0,
+   "debutPlaces": 0
   },
   "高橋利幸": {
    "debutRides": 1,
